@@ -144,7 +144,7 @@
       <rect width="160" height="55" fill="#0c1220" stroke="#4f46e5" stroke-width="1" rx="4" />
       <text x="10" y="15" class="milestone-year" fill="#4f46e5">2029+</text>
       <text x="10" y="28" class="milestone-body">» Sonic Wave Rollout</text>
-      <text x="10" y="38" class="milestone-body">» Hacktura Deep Tech Scale</text>
+      <text x="10" y="38" class="milestone-body">» Open-Source Tooling Scale</text>
       <text x="10" y="48" class="milestone-body">» Enterprise EV Fleet Sync</text>
     </g>
   </g>
