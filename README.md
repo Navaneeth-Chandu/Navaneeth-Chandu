@@ -4,19 +4,18 @@
   <img src="./terminal.svg" width="100%" alt="Terminal" />
 
   <h1>Navaneeth Chandran</h1>
-  <p><strong>Cybersecurity Engineer · Embedded Systems Developer · Founder, Hacktura R&amp;D</strong><br />Kerala, India</p>
+  <p><strong>Cybersecurity Engineer · Embedded Systems Developer</strong><br />Kerala, India</p>
 
   <p>
     <a href="https://github.com/Navaneeth-Chandu"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
     <a href="https://www.linkedin.com/in/navaneeth-chandran-bkm/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://hacktura.in"><img src="https://img.shields.io/badge/Hacktura_R%26D-0d1117?style=flat-square&logo=googlechrome&logoColor=70a5fd" alt="Hacktura R&D" /></a>
     <a href="mailto:navaneeth3029@gmail.com"><img src="https://img.shields.io/badge/Email-181717?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
   </p>
 </div>
 
 ---
 
-I build secure-by-design software and hardware across the stack — from Linux desktop tooling and Android/PC bridges to embedded firmware, wireless security tools, and AI security research. Founder of **Hacktura R&D** and **Hacktura Hackers Academy**.
+I build secure-by-design software and hardware across the stack — from Linux desktop tooling and Android/PC bridges to embedded firmware, wireless security tools, and AI security research.
 
 ## Selected Projects
 
@@ -43,17 +42,9 @@ I build secure-by-design software and hardware across the stack — from Linux d
 
 ---
 
-## Hacktura R&D
+## Hardware Architecture Highlights
 
-Research, hardware prototyping, and hands-on technical education — built with co-founder **Niranjan S M**, alongside **Nagesh A S** and **Shibin K S**.
-
-<div align="center">
-  <img src="./hacktura_ecosystem.svg" width="100%" alt="Hacktura R&D Ecosystem" />
-</div>
-
-### Hardware Architecture Highlights
-
-- **Hacktura Smart Tracking System:** ESP32 + NEO-6M GPS + SIM800L + MPU6050 field-deployable tracker with Kalman filtering, offline ring buffer, and SOS beacon mode.
+- **Smart Tracking System:** ESP32 + NEO-6M GPS + SIM800L + MPU6050 field-deployable tracker with Kalman filtering, offline ring buffer, and SOS beacon mode.
 - **Sonic Wave (Dual-Battery ABSS):** Automated dual-battery selection and seamless `<10ms` switching architecture.
 
 <div align="center">
