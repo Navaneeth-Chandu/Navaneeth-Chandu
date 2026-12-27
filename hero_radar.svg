@@ -152,7 +152,7 @@
     <!-- Labels for nodes -->
     <text x="35" y="78" fill="#ffffff" font-size="7" font-family="'Fira Code', monospace" opacity="0.6">SEC_RES</text>
     <text x="35" y="190" fill="#ffffff" font-size="7" font-family="'Fira Code', monospace" opacity="0.6">HW_DEV</text>
-    <text x="145" y="98" fill="#bf91f3" font-size="8" font-family="'Fira Code', monospace" opacity="0.9" font-weight="bold">HACKTURA</text>
+    <text x="145" y="98" fill="#bf91f3" font-size="8" font-family="'Fira Code', monospace" opacity="0.9" font-weight="bold">LINUX_DEV</text>
     <text x="250" y="138" fill="#38bdae" font-size="8" font-family="'Fira Code', monospace" opacity="0.9" font-weight="bold">SONIC_WAVE</text>
 
     <!-- Matrix rain particle elements -->
