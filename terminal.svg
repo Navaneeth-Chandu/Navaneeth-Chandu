@@ -85,12 +85,12 @@
   <circle cx="65" cy="20" class="win-button" fill="#27c93f" stroke="#1aab29" />
   
   <!-- Tab Name -->
-  <text x="425" y="24" fill="#8b949e" font-family="'Fira Code', monospace" font-size="11" text-anchor="middle">navaneeth@hacktura:~ (ssh)</text>
+  <text x="425" y="24" fill="#8b949e" font-family="'Fira Code', monospace" font-size="11" text-anchor="middle">navaneeth@dev:~ (ssh)</text>
   
   <!-- Terminal Content Lines -->
   <!-- Line 1: Command prompt initialization -->
   <g class="term-text" style="animation-delay: 0.2s;">
-    <text x="25" y="65"><tspan class="prompt">navaneeth@hacktura:~$</tspan> <tspan class="cmd">initialize_profile --identity="deep-tech-builder"</tspan></text>
+    <text x="25" y="65"><tspan class="prompt">navaneeth@dev:~$</tspan> <tspan class="cmd">initialize_profile --identity="deep-tech-builder"</tspan></text>
   </g>
 
   <!-- Line 2: Loading logs -->
@@ -109,7 +109,7 @@
 
   <!-- Line 6-9: Core details -->
   <g class="term-text" style="animation-delay: 4.2s;">
-    <text x="25" y="180">  ├─ <tspan class="info-label">FOUNDER &amp; CEO:</tspan> <tspan class="info-val">Hacktura R&amp;D (Cybersecurity &amp; Hardware Lab)</tspan></text>
+    <text x="25" y="180">  ├─ <tspan class="info-label">FOCUS:</tspan> <tspan class="info-val">Cybersecurity, Linux Systems &amp; Embedded Hardware</tspan></text>
   </g>
   <g class="term-text" style="animation-delay: 4.8s;">
     <text x="25" y="200">  ├─ <tspan class="info-label">CURRENT MISSION:</tspan> <tspan class="info-val">Sonic Wave (Intelligent EV Dual-Battery ABSS)</tspan></text>
