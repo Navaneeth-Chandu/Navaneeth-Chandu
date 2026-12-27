@@ -142,11 +142,11 @@ class NavaneethChandran:
 
 <div align="center">
 
-<a href="https://github.com/Navaneeth-hacker">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Navaneeth-hacker&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
+<a href="https://github.com/Navaneeth-Chandu">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Navaneeth-Chandu&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
 </a>
-<a href="https://github.com/Navaneeth-hacker">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Navaneeth-hacker&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
+<a href="https://github.com/Navaneeth-Chandu">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Navaneeth-Chandu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
 </a>
 
 </div>
@@ -207,7 +207,7 @@ FUTURE
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Navaneeth-hacker)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Navaneeth-Chandu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navaneeth-chandran-bkm/)
 [![Website](https://img.shields.io/badge/Hacktura_R%26D-70A5FD?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hacktura.in)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:navaneeth3029@gmail.com)
